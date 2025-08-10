@@ -26,45 +26,45 @@ const app = {
       {
         nameSong : 'Có chắc yêu là đây',
         authorSong : 'Sơn Tùng MTP',
-        audioSong : '/audio/SƠN TÙNG M-TP  CÓ CHẮC YÊU LÀ ĐÂY  OFFICIAL MUSIC VIDEO.mp3',
-        imageSong : '/img/yeubem.jpg'
+        audioSong : './audio/SƠN TÙNG M-TP  CÓ CHẮC YÊU LÀ ĐÂY  OFFICIAL MUSIC VIDEO.mp3',
+        imageSong : './img/yeubem.jpg'
       },
 
       {
         nameSong : 'Em gái mưa',
         authorSong : 'Hương Tràm',
-        audioSong : '/audio/Hương Tràm - Em Gái Mưa (Official MV).mp3',
-        imageSong : '/img/1.jpg'
+        audioSong : './audio/Hương Tràm - Em Gái Mưa (Official MV).mp3',
+        imageSong : './img/1.jpg'
       },
       {
         nameSong : 'Nơi này có anh',
         authorSong : 'Sơn Tùng MTP',
-        audioSong : '/audio/NƠI NÀY CÓ ANH  OFFICIAL MUSIC VIDEO  SƠN TÙNG M-TP.mp3',
-        imageSong : '/img/ff0d244d9020187e41312.jpg'
+        audioSong : './audio/NƠI NÀY CÓ ANH  OFFICIAL MUSIC VIDEO  SƠN TÙNG M-TP.mp3',
+        imageSong : './img/ff0d244d9020187e41312.jpg'
       },
       {
         nameSong : 'Yêu 5',
         authorSong : 'Rhymastic',
-        audioSong : '/audio/YÊU 5 - Rhymastic  LYRICS VIDEO.mp3',
-        imageSong : '/img/3.jpg'
+        audioSong : './audio/YÊU 5 - Rhymastic  LYRICS VIDEO.mp3',
+        imageSong : './img/3.jpg'
       },
       {
         nameSong : 'Hơn cả yêu',
         authorSong : 'Đức Phúc',
-        audioSong : '/audio/HƠN CẢ YÊU - ĐỨC PHÚC  OFFICIAL MUSIC VIDEO.mp3',
-        imageSong : '/img/6ffa83b835d5bd8be4c47.jpg'
+        audioSong : './audio/HƠN CẢ YÊU - ĐỨC PHÚC  OFFICIAL MUSIC VIDEO.mp3',
+        imageSong : './img/6ffa83b835d5bd8be4c47.jpg'
       },
       {
         nameSong : 'Sau tất cả ',
         authorSong : 'ERIK',
-        audioSong : '/audio/ERIK - SAU TẤT CẢ (Official Audio).mp3',
-        imageSong : '/img/7e8ab20d06608e3ed7711.jpg'
+        audioSong : './audio/ERIK - SAU TẤT CẢ (Official Audio).mp3',
+        imageSong : './img/7e8ab20d06608e3ed7711.jpg'
       },
       {
         nameSong : 'Tháng năm',
         authorSong : 'SOOBIN HOÀNG SƠN',
-        audioSong : '/audio/SOOBIN - THÁNG NĂM (Official Music Video).mp3',
-        imageSong : '/img/f2ccf0f3449eccc0958f5.jpg'
+        audioSong : './audio/SOOBIN - THÁNG NĂM (Official Music Video).mp3',
+        imageSong : './img/f2ccf0f3449eccc0958f5.jpg'
       },
 
 
