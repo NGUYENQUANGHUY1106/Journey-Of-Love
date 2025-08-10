@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Journey Of Love</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="shortcut icon" href="/img/ff0d244d9020187e41312.jpg" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="containner">
+      <div class="main">
+        <div class="left-song">
+            <div class="song-now">
+              <p style="margin-top: 20px;" class="title">Now Playing</p>
+            <div class="image">
+              <img src="" alt="" />
+            </div>
+            <div class="info-song-now">
+              <h4 class="name-song"></h4>
+              <p class="author"></p>
+            </div>
+            <div class="range-song">
+              <p class="first-time">0:00</p>
+              <input class="input-range" type="range" value="0" min="0" max="100" step="1" />
+              <p class="time-end"></p>
+            </div>
+            <div class="control">
+              <div class="btn btn-random  ">
+                <i class="fas fa-random "></i>
+              </div>
+              <div class="btn btn-prev">
+                <i class="fas fa-step-backward"></i>
+              </div>
+              <div class="btn btn-toggle ">
+                <i class="fas fa-pause icon-pause"></i>
+                <i class="fas fa-play icon-play"></i>
+              </div>
+              <div class="btn btn-next ">
+                <i class="fas fa-step-forward"></i>
+              </div>
+              <div class="btn btn-repeat "><i class="fas fa-redo"></i></div>
+            </div>
+
+            <div class="volume">
+                <div class="btn  btn-volume">
+                    <i class="fas fa-volume-up"></i>
+                </div>
+                <div class="range-audio">
+                    <input
+                      class="range-volume"
+                      type="range"
+                      value="100"
+                      min="0"
+                      max="100"
+                      step="1"
+                    />
+                  </div>
+            </div>
+            <audio src="" id="audio"></audio>
+          </div>
+        </div>
+
+        <div class="right-song">
+            <p class="title">Playlist</p>
+            <div class="list-song">
+                <div class="song">
+                    <div class="image-song">
+                        <img src="/img/sau-tat-ca.jpg" alt="">
+                    </div>
+                    <div class="info-song">
+                        <h4 class="name-song-list">Một đời</h4>
+                         <p class="author">Erik</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+    <script src="/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #e8b7c8;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+  #containner {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .main {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống hàng khi màn hình nhỏ */
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center;     /* Căn giữa dọc */
+    gap: 50px;
+    padding: 20px;
+    margin-top: 50px;
+  }
+
+  .left-song {
+    width: 500px;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0px 0px 0px 10px #fff;
+    margin-left: 0; /* Xóa margin cứng */
+  }
+.left-song .title
+{
+    font-size: 20px;
+    font-weight: 600;
+    color: #4a4a4a;
+}
+.left-song  .image 
+{
+    overflow: hidden;
+    width: 240px;
+    height: 240px;
+    margin: 0 auto;
+    margin-top: 30px;
+    border-radius: 50%;
+}
+.left-song .image img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+
+   
+}
+.left-song  .info-song-now
+{
+    margin-top: 20px;
+}
+.left-song .info-song-now .name-song
+{
+    font-size: 25px;
+    color: #4a4a4a;
+}
+.left-song .info-song-now .author
+{
+    font-size: 20px;
+    color: #4a4a4a;
+    opacity: 0.8;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.left-song .range-song
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.left-song .control
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.left-song .control .icon-pause
+{
+    display: none;
+}
+.btn {
+    padding: 10px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn i {
+    color: #4a4a4a;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: rgba(0, 0, 0, 0.1); /* Nền sáng khi hover */
+    transform: scale(1.1);
+}
+
+.btn:hover i {
+    color: #e91e63; /* Màu icon khi hover */
+}
+ .btn-random.active  .fa-random
+{
+    color: #e91e63;
+}
+.btn-repeat.active .fa-redo
+{
+    color: #e91e63;
+}
+.btn-toggle.playing .icon-play
+{
+  display: none;
+}
+.btn-toggle.playing .icon-pause
+{
+    display: block;
+}
+.left-song .input-range
+{
+    width: 100%;
+}
+.left-song .volume
+{
+  display:  flex;
+  align-items:  center;
+  margin-top: 20px;
+}
+.left-song .range-audio 
+{
+    width: 400px;
+}
+.left-song .range-audio .range-volume
+{
+    width: 100%;
+}
+/* Style chung cho range */
+.input-range,
+.range-volume {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #fff; 
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Track */
+.input-range::-webkit-slider-runnable-track,
+.range-volume::-webkit-slider-runnable-track {
+  height: 6px;
+  background: #fff; 
+  border-radius: 5px;
+}
+
+/* Thumb (nút tròn) */
+.input-range::-webkit-slider-thumb,
+.range-volume::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e8b7c8; 
+  border: 2px solid white;
+  cursor: pointer;
+  margin-top: -4px; 
+}
+
+/* Firefox */
+.input-range::-moz-range-thumb,
+.range-volume::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e8b7c8;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.input-range::-moz-range-track,
+.range-volume::-moz-range-track {
+  background: #f8cdd1;
+  height: 6px;
+  border-radius: 5px;
+}
+
+.right-song {
+    box-shadow: 0px 0px 0px 10px #fff;
+    padding: 20px;
+    border-radius: 20px;
+  }
+.right-song .title
+{
+    color: #4a4a4a;
+    font-size: 25px;
+    font-weight: 600;
+}
+.right-song .list-song
+{
+    width: 300px;
+    height: 500px;
+    overflow: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+
+}
+.right-song .song 
+{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.right-song .image-song 
+{
+    width: 50px;
+    height: 50px;
+}
+.right-song .image-song img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.right-song .list-song .name-song-list
+{
+    font-size: 22px;
+    color: #4a4a4a;
+
+}
+.right-song .info-song .author
+{
+    font-size: 20px;
+    color: #4a4a4a;
+    opacity: 0.8;
+}
+@media screen and (max-width: 1024px) {
+    .main {
+      flex-direction: column;
+    }
+  
+    .left-song,
+    .right-song {
+      width: 90%;
+      margin-left: 30px;
+    }
+  
+    .right-song .list-song {
+      height: auto; /* Cho phép mở rộng chiều cao */
+      max-height: 400px;
+    }
+  }
